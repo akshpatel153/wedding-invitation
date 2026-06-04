@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Great_Vibes, Cormorant_Garamond, Jost } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 
@@ -40,6 +41,7 @@ export default function RootLayout({
         <ScrollReveal />
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
